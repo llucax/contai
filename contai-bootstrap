@@ -1,6 +1,11 @@
 #!/bin/sh
 set -eu
 
+if test -f "$HOME/.profile"; then
+	# shellcheck source=/dev/null
+	. "$HOME/.profile"
+fi
+
 tool=
 
 # The RTK version that last set up the global configuration successfully.
